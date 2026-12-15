@@ -8,11 +8,11 @@ authors:
     affiliation: "University of Illinois Chicago, Department of Chemical Engineering"
 date-released: 2026-12-15
 version: 1.0.0
-repository-code: "https://zacadesanya.github.io/cellig-enzymes/"
+repository-code: "https://zacadesanya.github.io/Cellig-Enzymes/"
 references:
   - type: software
     title: "KBase narrative: biodegradation metagenomic analysis of cellulose-lignin bioplastics"
-    url: "https://kbase.us/n/279291/254/"
+    url: "https://doi.org/10.25982/279291.254/17433039"
 keywords:
   - metagenomics
   - protein structure prediction
