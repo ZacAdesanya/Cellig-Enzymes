@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these structures or this site, please cite it as below and credit Biohub ESM Atlas / ESMFold2."
+title: "Predicted structures of metagenomic enzyme candidates from lignocellulose- and plastic-amended soil (Tier 1 and Tier 2)"
+type: dataset
+authors:
+  - family-names: Adesanya
+    given-names: Taiwo Zacchaeus
+    affiliation: "University of Illinois Chicago, Department of Chemical Engineering"
+date-released: 2026-12-15
+version: 1.0.0
+repository-code: "https://zacadesanya.github.io/cellig-enzymes/"
+references:
+  - type: software
+    title: "KBase narrative: biodegradation metagenomic analysis of cellulose-lignin bioplastics"
+    url: "https://kbase.us/n/279291/254/"
+keywords:
+  - metagenomics
+  - protein structure prediction
+  - ESMFold2
+  - ESM Atlas
+  - biodegradation
+  - lignin
+  - cellulose
+license: MIT

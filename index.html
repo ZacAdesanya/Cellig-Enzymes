@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metagenomic enzyme candidates: predicted structures</title>
+<script>(function(){var t='dark';try{t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');}catch(e){try{if(matchMedia('(prefers-color-scheme: light)').matches)t='light';}catch(_){}}document.documentElement.setAttribute('data-theme',t);})();</script>
+<style>
+:root{--bg:#0b0e14;--panel:#121722;--line:#222a3a;--tx:#e8ecf4;--mut:#8b96ab;--ac:#6ea8fe;--onac:#0b0e14;--st1:#18213a;--st2:#0e1320;--cb:rgba(11,14,20,.72);--dot:#2a3348;--dot2:#3b4a6e;--shadow:none;color-scheme:dark}
+[data-theme=light]{--bg:#f5f6fa;--panel:#fff;--line:#dde2ec;--tx:#161a25;--mut:#5b657a;--ac:#2563eb;--onac:#fff;--st1:#ffffff;--st2:#e9eefb;--cb:rgba(255,255,255,.82);--dot:#d3d9e6;--dot2:#aebbd8;--shadow:0 6px 24px rgba(30,50,100,.08);color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.5}
+a{color:var(--ac);text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 32px;font-size:14px;color:var(--mut)}nav b{color:var(--tx);letter-spacing:.02em}nav a{margin-left:20px;color:var(--mut)}nav a:hover{color:var(--tx)}
+.hero{display:grid;grid-template-columns:minmax(300px,5fr) 7fr;gap:8px;max-width:1280px;margin:0 auto;padding:8px 32px 24px;min-height:620px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ac)}
+h1{font-size:clamp(30px,4.2vw,50px);line-height:1.08;margin:10px 0 14px;font-weight:700}
+.lead{color:var(--mut);max-width:30em;margin:0 0 22px}
+.btns a{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;font-size:14px;margin-right:10px}
+.b1{background:var(--ac);color:var(--onac)}.b2{border:1px solid var(--line);color:var(--tx)}.b2:hover{border-color:var(--ac)}
+.stage{position:relative;height:600px;border-radius:18px;background:radial-gradient(circle at 50% 45%,var(--st1) 0%,var(--st2) 62%,var(--bg) 100%);box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden}
+#hv{position:absolute;inset:0;transition:opacity .45s}#hv.off{opacity:0}
+.cap{position:absolute;left:18px;bottom:16px;right:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;pointer-events:none}
+.cap .box{background:var(--cb);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:12px;padding:12px 14px;pointer-events:auto;max-width:62%}
+.cap .id{font-weight:700;font-size:16px}.cap .id a{color:var(--tx)}.cap .m{font-size:12px;color:var(--mut)}
+.cap .ft{margin-top:6px;font-size:13px;min-height:20px}.cap .ft i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+.leg{width:150px}.leg .bar{height:8px;border-radius:4px;margin:4px 0}.leg .t{display:flex;justify-content:space-between;font-size:11px;color:var(--mut)}
+.dots{position:absolute;top:14px;left:0;right:0;display:flex;justify-content:center;gap:7px}
+.dots button{width:26px;height:4px;border:0;border-radius:2px;background:var(--dot);padding:0;cursor:pointer;position:relative;overflow:hidden}
+.dots button.on{background:var(--dot2)}.dots button.on::after{content:"";position:absolute;left:0;top:0;bottom:0;background:var(--ac);width:0;animation:fill var(--dur) linear forwards}
+.paused .dots button.on::after{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.tg{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;font-size:12px;padding:4px 10px;cursor:pointer;margin-left:20px}.tg:hover{color:var(--tx);border-color:var(--ac)}
+.pp{position:absolute;top:8px;right:12px;background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;font-size:12px;padding:3px 9px;cursor:pointer}
+.stats{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{box-shadow:var(--shadow);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}.stat b{display:block;font-size:34px;line-height:1.1}.stat span{color:var(--mut);font-size:13px}
+.tiers{max-width:1280px;margin:18px auto 0;padding:0 32px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{box-shadow:var(--shadow);display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;color:var(--tx);transition:border-color .2s,transform .2s}.card:hover{border-color:var(--ac);transform:translateY(-2px)}
+.card h2{margin:0 0 4px;font-size:20px}.card p{margin:0 0 14px;color:var(--mut);font-size:14px}
+.mos{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.mos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#fff}
+.card .go{display:block;margin-top:14px;color:var(--ac);font-size:14px;font-weight:600}
+.note{max-width:1280px;margin:22px auto 48px;padding:0 32px;color:var(--mut);font-size:13px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.stage{height:460px}.stats{grid-template-columns:1fr 1fr}.tiers{grid-template-columns:1fr}.cap .box{max-width:100%}.leg{display:none}}
+</style></head><body>
+<nav><b>Soil metagenome enzyme candidates</b><span><a href="tier1/DDLHLLMG_00374/index.html">Tier 1</a><a href="tier2/AENOLBKE_00545/index.html">Tier 2</a><a href="browse.html">Browse all 49</a><a href="manifest.csv">manifest.csv</a><button class="tg" id="theme" title="Switch light / dark">Theme</button></span></nav>
+<section class="hero">
+ <div><div class="eyebrow">ESMFold2 &middot; ESM Atlas annotations</div>
+ <h1>49 unknown enzymes, folded for the first time.</h1>
+ <p class="lead">None of the metagenomic candidates was in the ESM Atlas, so each was folded on demand from its sequence. The structure on the right changes every few seconds. Colours show where the Atlas's learned features fire along the chain.</p>
+ <div class="btns"><a class="b1" id="open" href="#">Open this protein</a><a class="b2" href="browse.html">Browse all 49</a></div></div>
+ <div class="stage" id="stage"><div id="hv"></div><div class="dots" id="dots"></div><button class="pp" id="pp">Pause</button>
+  <div class="cap"><div class="box"><div class="id"><a id="cid" href="#"></a></div><div class="m" id="cm"></div><div class="ft" id="cf"></div></div>
+  <div class="leg"><div class="m" id="lt" style="font-size:11px;color:var(--mut)"></div><div class="bar" id="lb"></div><div class="t"><span id="l0"></span><span id="l1"></span></div></div></div></div>
+</section>
+<section class="stats">
+ <div class="stat"><b>49</b><span>predicted structures</span></div>
+ <div class="stat"><b>0</b><span>already in the ESM Atlas</span></div>
+ <div class="stat"><b>12</b><span>with pTM &ge; 0.8</span></div>
+ <div class="stat"><b>6</b><span>treatments: Biobag, Cellulose, LDPE, Lignin 5 and 10, loamy soil</span></div>
+</section>
+<section class="tiers">
+ <a class="card" href="browse.html#t1"><h2>Tier 1: catalytic candidates</h2><p>11 proteins with an annotated catalytic function. Six highest-confidence shown.</p><div class="mos"><img src='tier1/NGMLEOHF_00198/NGMLEOHF_00198_thumb.jpg' alt='NGMLEOHF_00198' loading='lazy'><img src='tier1/DDLHLLMG_00536/DDLHLLMG_00536_thumb.jpg' alt='DDLHLLMG_00536' loading='lazy'><img src='tier1/HGDCLHMD_00238/HGDCLHMD_00238_thumb.jpg' alt='HGDCLHMD_00238' loading='lazy'><img src='tier1/HGDCLHMD_00116/HGDCLHMD_00116_thumb.jpg' alt='HGDCLHMD_00116' loading='lazy'><img src='tier1/NGMLEOHF_00458/NGMLEOHF_00458_thumb.jpg' alt='NGMLEOHF_00458' loading='lazy'><img src='tier1/DDLHLLMG_00487/DDLHLLMG_00487_thumb.jpg' alt='DDLHLLMG_00487' loading='lazy'></div><span class="go">Browse Tier 1 &rarr;</span></a>
+ <a class="card" href="browse.html#t2"><h2>Tier 2: true unknowns</h2><p>38 proteins with no confident annotation. Six highest-confidence shown.</p><div class="mos"><img src='tier2/AENOLBKE_00545/AENOLBKE_00545_thumb.jpg' alt='AENOLBKE_00545' loading='lazy'><img src='tier2/DDLHLLMG_00261/DDLHLLMG_00261_thumb.jpg' alt='DDLHLLMG_00261' loading='lazy'><img src='tier2/HGDCLHMD_00139/HGDCLHMD_00139_thumb.jpg' alt='HGDCLHMD_00139' loading='lazy'><img src='tier2/DDLHLLMG_00537/DDLHLLMG_00537_thumb.jpg' alt='DDLHLLMG_00537' loading='lazy'><img src='tier2/HGDCLHMD_00180/HGDCLHMD_00180_thumb.jpg' alt='HGDCLHMD_00180' loading='lazy'><img src='tier2/DDLHLLMG_00368/DDLHLLMG_00368_thumb.jpg' alt='DDLHLLMG_00368' loading='lazy'></div><span class="go">Browse Tier 2 &rarr;</span></a>
+</section>
+<p class="note">pTM and pLDDT are on a 0&ndash;1 scale. Low pTM (many Tier 2 proteins) means the overall fold is uncertain, so treat feature colours there as hints. Each protein page has the full interactive view, PDB and mmCIF files, and the Atlas comment. Novel enzymes from the biodegradation metagenome of cellulose-lignin bioplastics; supporting analysis in the <a href="https://kbase.us/n/279291/254/">KBase narrative</a>.</p>
+<script src="assets/3Dmol-min.js"></script><script src="assets/hero.js"></script>
+<script>
+const DUR=7800, FT=DUR/4;                       // protein every 7.8 s, view changes 4x per protein
+const RD=[[62,78,126],[86,140,210],[253,224,140],[244,140,66],[236,50,100]],RL=[[196,206,232],[110,152,222],[240,190,70],[232,118,40],[200,30,80]];
+const isLight=()=>document.documentElement.getAttribute('data-theme')==='light';
+let RAMP=isLight()?RL:RD;
+const hex=c=>'#'+c.map(x=>Math.round(x).toString(16).padStart(2,'0')).join('');
+const lerp=(a,b,t)=>a.map((x,i)=>x+(b[i]-x)*t);
+function ramp(t){t=Math.max(0,Math.min(1,t));const s=t*4,i=Math.min(3,Math.floor(s));return hex(lerp(RAMP[i],RAMP[i+1],s-i));}
+const pc=b=>b>0.9?'#0053d6':b>0.7?'#65cbf3':b>0.5?'#ffdb13':'#ff7d45';
+document.getElementById('stage').style.setProperty('--dur',DUR+'ms');
+const H=window.HERO, v=$3Dmol.createViewer('hv',{backgroundAlpha:0,antialias:true});
+const gradient=()=>'linear-gradient(90deg,'+RAMP.map(c=>hex(c)).join(',')+')';
+let pi=-1, fi=0, paused=false, timers=[];
+const dots=document.getElementById('dots'); H.forEach((h,i)=>{const b=document.createElement('button');b.title=h.id;b.onclick=()=>go(i);dots.appendChild(b);});
+function paint(h,k){
+  let cols,txt,dot,lt,l0,l1,bar;
+  if(k===0){cols=h.plddt.map(pc);txt='Prediction confidence (pLDDT)';dot='#0053d6';lt='pLDDT';bar='linear-gradient(90deg,#ff7d45,#ffdb13,#65cbf3,#0053d6)';l0='low';l1='very high';}
+  else{const f=h.feats[k-1],mx=Math.max(...f.act,1e-9);cols=f.act.map(a=>ramp(a/mx));txt=f.label;dot='#f48c42';lt='Atlas feature activation';bar=gradient();l0='none';l1='peak';}
+  v.setStyle({},{cartoon:{colorfunc:a=>cols[a.resi-1]||'#556',thickness:0.45}});v.render();
+  document.getElementById('cf').innerHTML='<i style="background:'+dot+'"></i>'+txt;
+  document.getElementById('lt').textContent=lt;document.getElementById('lb').style.background=bar;document.getElementById('l0').textContent=l0;document.getElementById('l1').textContent=l1;
+}
+function setTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('theme',t);}catch(e){}RAMP=isLight()?RL:RD;if(pi>=0)paint(H[pi],fi);}
+document.getElementById('theme').onclick=()=>setTheme(isLight()?'dark':'light');
+try{matchMedia('(prefers-color-scheme: light)').addEventListener('change',e=>{let s=null;try{s=localStorage.getItem('theme');}catch(_){}if(!s)setTheme(e.matches?'light':'dark');});}catch(e){}
+function show(i){
+  const h=H[i],el=document.getElementById('hv');pi=i;fi=0;
+  [...dots.children].forEach((b,j)=>{b.classList.remove('on');if(j===i){void b.offsetWidth;b.classList.add('on');}});
+  v.removeAllModels();v.addModel(h.pdb,'pdb');v.setStyle({},{cartoon:{color:'#556'}});v.zoomTo();v.zoom(0.78);
+  v.rotate(Math.random()*360,'y');v.spin('y',0.6);paint(h,0);
+  const u=h.dir+'/'+h.id+'/index.html';
+  document.getElementById('cid').textContent=h.id;document.getElementById('cid').href=u;document.getElementById('open').href=u;
+  document.getElementById('cm').textContent=h.tier+' · '+h.treat+' · '+h.L+' aa · pTM '+h.ptm.toFixed(2)+' · pLDDT '+h.pl.toFixed(2);
+}
+function clear(){timers.forEach(clearTimeout);timers=[];}
+function schedule(){clear();if(paused)return;
+  for(let k=1;k<=3;k++)timers.push(setTimeout(()=>{fi=k;paint(H[pi],k);},FT*k));
+  timers.push(setTimeout(()=>go((pi+1)%H.length),DUR));}
+function go(i){clear();const el=document.getElementById('hv');el.classList.add('off');
+  timers.push(setTimeout(()=>{show(i);el.classList.remove('off');schedule();},430));}
+document.getElementById('pp').onclick=function(){paused=!paused;this.textContent=paused?'Play':'Pause';document.getElementById('stage').classList.toggle('paused',paused);if(paused){clear();v.spin(false);}else{v.spin('y',0.6);go((pi+1)%H.length);}};
+window.addEventListener('resize',()=>{v.resize();v.render();});
+show(0);schedule();
+</script></body></html>
