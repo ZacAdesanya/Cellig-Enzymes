@@ -1,5 +1,5 @@
 import json, os, shutil, csv
-W='/home/claude/work'; S=f'{W}/site2'
+W='/home/claude/work'; S=os.environ.get('OUT',f'{W}/site2')
 rows=json.load(open(f'{W}/rows.json'))
 def browse_theme(ix):
     import re

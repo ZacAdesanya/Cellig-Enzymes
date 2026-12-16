@@ -4,8 +4,6 @@ This repository documents structures of novel enzymes identified during biodegra
 
 It is an interactive structure viewer for 49 protein candidates from a soil and sand biodegradation metagenome (cellulose-lignin films, bioplastic and LDPE treatments). None of the proteins was in the ESM Atlas, so each was folded on demand from its sequence with ESMFold2 and annotated with the Atlas's ESMC sparse-autoencoder (SAE) features.
 
-**Live site:** `https://OWNER.github.io/REPO/` (replace after publishing)
-
 | Set | Proteins | Mean pTM | Mean pLDDT | Notes |
 |---|---|---|---|---|
 | Tier 1, catalytic candidates | 11 | 0.78 | 0.88 | 6 with pTM >= 0.8 |
@@ -36,13 +34,6 @@ scripts/              build scripts (provenance)
 ```
 Column and file definitions are in [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md).
 
-## Publish on GitHub Pages
-1. Create a new repository and push the contents of this folder to `main`.
-2. **Settings > Pages**: set the source to either *Deploy from a branch* (`main`, `/ (root)`) or *GitHub Actions* (the included workflow `.github/workflows/pages.yml` then deploys on every push).
-3. Open `https://<user>.github.io/<repo>/`.
-4. Replace `OWNER/REPO` in this README and in `CITATION.cff`.
-
-The site is fully static; `.nojekyll` is included so GitHub does not process it. The repository is about 70 MB, well inside GitHub's limits (no single file is over 100 MB).
 
 ## Method
 1. Sequences from `tier1_catalytic_candidates.xlsx` and `tier2_true_unknowns.csv` were submitted to the Biohub ESM Atlas (biohub.ai). All 49 were absent from the Atlas and folded on demand with ESMFold2; returned sequences were checked to match the input exactly.

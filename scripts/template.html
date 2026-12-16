@@ -32,6 +32,7 @@ table.kv td{padding:2px 8px 2px 0;vertical-align:top}table.kv td:first-child{col
 <div class="mrow" data-m="rainbow"><div class="t"><span class="l">Sequence position (N to C)</span></div><div class="d">Blue at the N-terminus to red at the C-terminus.</div></div>
 <h3>Top ESMC SAE features</h3><div id="feats"></div>
 <div class="legend" id="lg"></div>
+<h3>Docking <span class="small">AutoDock Vina, in-silico</span></h3><div id="dock" class="small"></div>
 <h3>Atlas comment</h3><div class="com">__COMMENT__</div>
 <h3>Figures</h3><div class="fig"><img src="__ID___plddt.png" alt="pLDDT render"><a href="__ID___plddt.png" download>pLDDT, 2400x1800 PNG</a> &middot; <a href="__ID___rainbow.png" download>rainbow PNG</a></div>
 <h3>Files</h3><table class="kv"><tr><td>Structure</td><td><a href="__ID__.pdb" download>PDB</a> &middot; <a href="__ID__.cif" download>mmCIF</a></td></tr><tr><td>Data</td><td><a href="data.json" download>data.json</a> &middot; <a href="comments.md">comments.md</a></td></tr></table>
@@ -42,6 +43,7 @@ table.kv td{padding:2px 8px 2px 0;vertical-align:top}table.kv td:first-child{col
 <div id="v"></div><div id="tracks"><svg id="svg" preserveAspectRatio="none"></svg></div><div id="seq"></div></div></main><div id="tip"></div>
 <script src="../../assets/3Dmol-min.js"></script>
 <script>
+const DK=__DOCK__;
 const D=__DATA__; const PDB=__PDB__;
 const L=D.L, seq=D.seq, F=D.features, pl=D.plddt;
 const v=$3Dmol.createViewer('v',{backgroundColor:getComputedStyle(document.documentElement).getPropertyValue('--vbg').trim()||'#10141d',antialias:true}); v.addModel(PDB,'pdb');
@@ -59,18 +61,40 @@ function colors(){
  if(mode.t==='plddt')return pl.map(pc);
  if(mode.t==='rainbow')return pl.map((_,i)=>hsl2hex(rb(i)));
  const f=F[mode.i],mx=Math.max(...f.act,1e-9);return f.act.map(a=>ramp(a/mx));}
+let dm=null,dres=[];
 function applyStyle(){
  v.removeAllSurfaces(); cur=colors();
  const cf=a=>cur[a.resi-1]||'#cccccc';
- if(style==='stick')v.setStyle({},{stick:{radius:0.14,colorfunc:cf}});
- else v.setStyle({},{cartoon:{colorfunc:cf,thickness:0.4}});
- if(style==='surf'){v.addSurface($3Dmol.SurfaceType.VDW,{opacity:0.8,colorfunc:cf});}
- if(sel){v.addStyle({resi:sel},{stick:{radius:0.22,color:isLight()?'#000':'#fff'}});}
+ if(style==='stick')v.setStyle({model:0},{stick:{radius:0.14,colorfunc:cf}});
+ else v.setStyle({model:0},{cartoon:{colorfunc:cf,thickness:0.4}});
+ if(style==='surf'){v.addSurface($3Dmol.SurfaceType.VDW,{opacity:0.8,colorfunc:cf},{model:0});}
+ if(dres.length){v.addStyle({model:0,resi:dres},{stick:{radius:0.12,colorfunc:cf}});}
+ if(sel){v.addStyle({model:0,resi:sel},{stick:{radius:0.22,color:isLight()?'#000':'#fff'}});}
  v.render(); paintSeq(); drawTracks(); legend();}
 function legend(){const lg=document.getElementById('lg');
  if(mode.t==='plddt')lg.innerHTML='<i style="background:#0053d6"></i>&gt;0.9 <i style="background:#65cbf3"></i>0.7-0.9 <i style="background:#ffdb13"></i>0.5-0.7 <i style="background:#ff7d45"></i>&lt;0.5';
  else if(mode.t==='rainbow')lg.innerHTML='N <i style="width:80px;background:linear-gradient(90deg,#00f,#0ff,#0f0,#ff0,#f00)"></i> C';
  else{const mx=Math.max(...F[mode.i].act).toFixed(2);lg.innerHTML='0 <i style="width:80px;background:linear-gradient(90deg,'+RAMP.map(hex).join(',')+')"></i> '+mx+' activation ('+(isLight()?'white':'dark')+' = none)';}}
+// docking panel
+(function(){const el=document.getElementById('dock');
+ if(!DK){el.innerHTML='Not docked.';return;}
+ let h='<p style="margin:0 0 6px">Substrate fragments docked into the largest buried pocket (volume '+DK.pocket.volume+' &Aring;<sup>3</sup>, '+DK.pocket.n_lining+' lining residues; 22 &Aring; box). Scores are hypotheses, not binding energies.</p>';
+ if(DK.pocket.relax>0)h+='<p style="color:#e8a33d;margin:0 0 6px">Weakly enclosed site: no deep pocket was found, so this is the most buried surface cleft.</p>';
+ if(DK.ptm<0.5)h+='<p style="color:#e8a33d;margin:0 0 6px">Low-confidence fold (pTM '+DK.ptm.toFixed(2)+'): pocket and poses are exploratory.</p>';
+ h+='<table class="kv" style="width:100%"><tr><td>Substrate</td><td>kcal/mol</td><td>LE</td><td>Null</td></tr>';
+ DK.ligands.forEach((l,i)=>{const ok=l.affinity<0;h+='<tr class="dl" data-i="'+i+'" style="cursor:pointer"><td><a>'+l.id+'</a><br><span class="small">'+l.group+'</span></td><td>'+(ok?l.affinity.toFixed(1):'none')+'</td><td>'+(ok?l.le.toFixed(2):'')+'</td><td>'+(l.null!=null?l.null.toFixed(1):'')+'</td></tr>';});
+ h+='</table><div id="dinfo" style="margin-top:6px"></div><p class="small">LE = kcal/mol per heavy atom. Null = same ligand docked at a surface site away from the pocket (cellobiose and PBAT only); a pocket score close to its null means no real preference.</p>';
+ el.innerHTML=h;
+ el.querySelectorAll('.dl').forEach(r=>r.onclick=()=>{const i=+r.dataset.i,l=DK.ligands[i];
+  el.querySelectorAll('.dl').forEach(x=>x.style.background='');r.style.background='var(--on)';
+  v.removeAllShapes();v.removeAllLabels();
+  if(dm){v.removeModel(dm);dm=null;} dm=v.addModel(l.pdb,'pdb'); dm.setStyle({},{stick:{radius:0.2,colorscheme:'greenCarbon'}});
+  dres=l.contacts; applyStyle();
+  (l.hb||[]).forEach(h=>{v.addCylinder({dashed:true,dashLength:0.25,gapLength:0.15,radius:0.05,color:'#f5c518',fromCap:1,toCap:1,start:{x:h.a[0],y:h.a[1],z:h.a[2]},end:{x:h.b[0],y:h.b[1],z:h.b[2]}});v.addLabel(h.r.split(' ')[0],{position:{x:h.b[0],y:h.b[1],z:h.b[2]},fontSize:11,fontColor:isLight()?'black':'white',backgroundColor:isLight()?'white':'black',backgroundOpacity:0.7,borderThickness:0});});
+  v.zoomTo({model:dm}); v.zoom(0.3); v.render();
+  let t=l.contacts.length+' residues within 4 &Aring; of the pose.';
+  if(l.feat_hits.length)t+=' Overlaps Atlas feature regions: '+l.feat_hits.slice(0,2).map(f=>f.label+' ('+f.n+')').join('; ')+'.';
+  document.getElementById('dinfo').innerHTML=t+(l.hb&&l.hb.length?' '+l.hb.length+' polar contacts &le;3.5 &Aring; (yellow dashes).':'')+' Modes: '+l.modes.map(x=>x.toFixed(1)).join(', ')+'.';});})();
 // features list
 const fe=document.getElementById('feats');
 F.forEach((f,i)=>{const d=document.createElement('div');d.className='mrow';d.dataset.m='f'+i;

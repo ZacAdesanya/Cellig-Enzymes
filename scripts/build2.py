@@ -6,7 +6,7 @@ T1={d['id']:d for d in json.load(open(f'{W}/cands.json'))}
 T2={d['id']:d for d in json.load(open(f'{W}/cands2.json'))}
 DB={os.path.basename(p)[:-5]:json.load(open(p)) for p in glob.glob(f'{W}/db/*.json')}
 tmpl=open(f'{W}/b2/template.html').read()
-OUT=f'{W}/site2'; shutil.rmtree(OUT,ignore_errors=True)
+OUT=os.environ.get('OUT',f'{W}/site2'); shutil.rmtree(OUT,ignore_errors=True)
 os.makedirs(f'{OUT}/assets'); shutil.copy('/tmp/npm3d/node_modules/3dmol/build/3Dmol-min.js',f'{OUT}/assets/3Dmol-min.js')
 open(f'{OUT}/.nojekyll','w').write('')
 today='2026-12-14'; rows=[]; problems=[]
@@ -56,7 +56,7 @@ Tier: {tier} | Treatment: {c['treatment']} | Length: {r['L']} aa | Atlas hash: {
         page=(tmpl.replace('__ID__',pid).replace('__TIER__',tier).replace('__TREAT__',esc(c['treatment'])).replace('__STATUS__',status)
             .replace('__PTM__',f"{r['ptm']:.2f}").replace('__PLDDT__',f"{r['mean_plddt']:.2f}").replace('__L__',str(r['L']))
             .replace('__COMMENT__',paras).replace('__KV__',kvh).replace('__DATE__',today).replace('__HASH__',r['hash'])
-            .replace('__DATA__',json.dumps(data,separators=(',',':'))).replace('__PDB__',json.dumps(r['pdb'])))
+            .replace('__DOCK__',(open(f'{W}/dock/final/{pid}.json').read() if os.path.exists(f'{W}/dock/final/{pid}.json') else 'null')).replace('__DATA__',json.dumps(data,separators=(',',':'))).replace('__PDB__',json.dumps(r['pdb'])))
         open(f'{d}/index.html','w').write(page)
         # thumbnail
         th=f'{d}/{pid}_thumb.jpg'

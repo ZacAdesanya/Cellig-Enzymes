@@ -12,3 +12,9 @@ These are the scripts used to generate the site from the Atlas outputs. They are
 
 Paths inside the scripts point at the original working directory (`/home/claude/work`); edit the `W`/`S` constants before running. The raw Atlas JSON records (`db/*.json`) are not in this repository; they can be regenerated from the sequences via the Atlas.
 Requirements: Python 3, `gemmi`, `Pillow`, `openpyxl`, PyMOL (open-source) and 3Dmol.js 2.4.2.
+
+Docking: `ligands.py` (substrates), `pockets.py` (geometric pocket finder), `worker.py` (Vina runs, resumable), `dock_post.py` and `dock_site.py` (summaries, `docking.html`). Requires `vina` (build with Boost headers), `meeko`, `rdkit`, `gemmi`.
+
+
+## Lignin linkage round
+`ligands2.py` defines and prepares the 10 added ligands; `worker2.py` docks them at the stored pockets (add `trimer` as a third argument for the trimer); `seedcheck.py` repeats 44 dockings with another seed to estimate search noise; `lig_analysis.py` builds `lignin_linkage_scores.csv` including pose contacts; `lig_fig.py` draws the summary figure. `dock_post.py` and `dock_site.py` now cover all 17 ligands.
