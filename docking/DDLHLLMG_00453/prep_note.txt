@@ -1,0 +1,4 @@
+allow_bad_res used: residues failing template matching were removed from the receptor.
+No template matched for residue_key='A:169'
+tried 3 templates for residue_key='A:169'excess_H_ok=False
+matched with excess inter-residue bond(s): A:169

@@ -1,0 +1,13 @@
+allow_bad_res used: residues failing template matching were removed from the receptor.
+No template matched for residue_key='A:141'
+tried 3 templates for residue_key='A:141'excess_H_ok=False
+matched with excess inter-residue bond(s): A:141
+No template matched for residue_key='A:218'
+tried 3 templates for residue_key='A:218'excess_H_ok=False
+matched with excess inter-residue bond(s): A:218
+No template matched for residue_key='A:232'
+tried 3 templates for residue_key='A:232'excess_H_ok=False
+matched with excess inter-residue bond(s): A:232
+No template matched for residue_key='A:242'
+tried 3 templates for residue_key='A:242'excess_H_ok=False
+matched with excess inter-residue bond(s): A:242

@@ -1,0 +1,796 @@
+tier,id,treatment,ptm,pocket_volume_A3,ligand,substrate_class,vina_kcal_mol,ligand_efficiency,null_site_kcal_mol,n_contacting_residues,overlapping_atlas_feature
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,cellobiose,Cellulose,-7.29,-0.317,-2.97,10,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,maltose,Starch (Biobag),-6.79,-0.295,,13,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,GGE_b-O-4,Lignin beta-O-4 dimer,-6.58,-0.286,,12,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,pinoresinol,Lignin beta-beta dimer,-8.18,-0.315,,12,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,PBAT_BTBA,PBAT fragment (Biobag),-5.77,-0.206,-2.59,12,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,BHBT,PBAT hydrolysis product,-6.18,-0.281,,15,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,hexadecane,LDPE oligomer,-4.29,-0.268,,11,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.25,-0.25,,12,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,DDC_b-5,beta-5 phenylcoumaran,-6.79,-0.261,,9,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,biphenyl_5-5,5-5 biphenyl dimer,-6.33,-0.243,,14,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.76,-0.26,,15,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.95,-0.316,,13,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,diarylpropane_b-1,beta-1 diarylpropane,-7.07,-0.307,,12,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.68,-0.307,,12,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,vanillin,Monomer (vanillin),-5.21,-0.474,,9,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,ferulic_acid,Monomer (ferulic acid),-6.32,-0.451,,9,PAD Ca2+-binding catalytic core
+Tier 1,NGMLEOHF_00198,Lignin_10,0.97,88,b-O-4_trimer,beta-O-4 trimer,-6.92,-0.187,,16,PAD Ca2+-binding catalytic core
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,cellobiose,Cellulose,-5.83,-0.253,-3.03,15,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,maltose,Starch (Biobag),-5.84,-0.254,,14,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,GGE_b-O-4,Lignin beta-O-4 dimer,-6.42,-0.279,,14,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,pinoresinol,Lignin beta-beta dimer,-6.9,-0.265,,12,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,PBAT_BTBA,PBAT fragment (Biobag),-5.16,-0.184,-2.62,14,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,BHBT,PBAT hydrolysis product,-4.99,-0.227,,12,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,hexadecane,LDPE oligomer,-4.36,-0.273,,11,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.88,-0.235,,12,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,DDC_b-5,beta-5 phenylcoumaran,-5.75,-0.221,,13,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,biphenyl_5-5,5-5 biphenyl dimer,-6.38,-0.245,,13,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.42,-0.247,,15,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.08,-0.276,,14,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,diarylpropane_b-1,beta-1 diarylpropane,-6.37,-0.277,,13,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.19,-0.248,,13,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,vanillin,Monomer (vanillin),-4.78,-0.435,,7,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,ferulic_acid,Monomer (ferulic acid),-5.44,-0.389,,9,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,DDLHLLMG_00536,Lignin_5,0.97,46,b-O-4_trimer,beta-O-4 trimer,-5.75,-0.155,,12,"Thioesterase chain-wide activation, N-termini/PTS1"
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,cellobiose,Cellulose,-6.75,-0.293,-3.86,15,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,maltose,Starch (Biobag),-6.61,-0.287,,14,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,GGE_b-O-4,Lignin beta-O-4 dimer,-7.64,-0.332,,16,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,pinoresinol,Lignin beta-beta dimer,-9.18,-0.353,,15,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,PBAT_BTBA,PBAT fragment (Biobag),-6.83,-0.244,-3.86,19,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,BHBT,PBAT hydrolysis product,-6.62,-0.301,,14,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,hexadecane,LDPE oligomer,-4.93,-0.308,,11,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,SGE_b-O-4,Syringyl beta-O-4 dimer,-7.57,-0.303,,15,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,DDC_b-5,beta-5 phenylcoumaran,-8.82,-0.339,,17,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,biphenyl_5-5,5-5 biphenyl dimer,-7.87,-0.303,,18,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.68,-0.295,,18,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-7.3,-0.332,,16,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,diarylpropane_b-1,beta-1 diarylpropane,-7.72,-0.336,,15,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-8.49,-0.34,,20,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,vanillin,Monomer (vanillin),-5.3,-0.482,,10,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,ferulic_acid,Monomer (ferulic acid),-6.39,-0.456,,11,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00238,Biobag,0.96,431,b-O-4_trimer,beta-O-4 trimer,-7.79,-0.211,,19,N-terminal Rossmann cofactor loop
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,cellobiose,Cellulose,-4.58,-0.199,-3.21,8,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,maltose,Starch (Biobag),-4.53,-0.197,,9,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,GGE_b-O-4,Lignin beta-O-4 dimer,-4.67,-0.203,,6,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,pinoresinol,Lignin beta-beta dimer,-5.38,-0.207,,7,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,PBAT_BTBA,PBAT fragment (Biobag),-4.5,-0.161,-2.31,6,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,BHBT,PBAT hydrolysis product,-4.71,-0.214,,6,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,hexadecane,LDPE oligomer,-3.38,-0.211,,5,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,SGE_b-O-4,Syringyl beta-O-4 dimer,-4.78,-0.191,,7,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,DDC_b-5,beta-5 phenylcoumaran,-5.42,-0.208,,8,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,biphenyl_5-5,5-5 biphenyl dimer,-5.35,-0.206,,8,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,diarylether_4-O-5,4-O-5 diaryl ether dimer,-4.71,-0.181,,7,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-4.7,-0.214,,7,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,diarylpropane_b-1,beta-1 diarylpropane,-4.85,-0.211,,7,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.42,-0.217,,9,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,vanillin,Monomer (vanillin),-3.73,-0.339,,5,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,ferulic_acid,Monomer (ferulic acid),-4.29,-0.306,,5,Helical lid over pocket
+Tier 1,HGDCLHMD_00116,Biobag,0.95,15,b-O-4_trimer,beta-O-4 trimer,-4.74,-0.128,,9,Helical lid over pocket
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,cellobiose,Cellulose,-6.73,-0.293,-3.42,14,Catalytic TM helix and loop
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,maltose,Starch (Biobag),-6.52,-0.283,,12,Catalytic TM helix and loop
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,GGE_b-O-4,Lignin beta-O-4 dimer,-7.09,-0.308,,12,Lipid-exposed TM hairpins
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,pinoresinol,Lignin beta-beta dimer,-8.08,-0.311,,13,Catalytic TM helix and loop
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,PBAT_BTBA,PBAT fragment (Biobag),-6.19,-0.221,-2.99,16,Lipid-exposed TM hairpins
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,BHBT,PBAT hydrolysis product,-6.89,-0.313,,17,Catalytic TM helix and loop
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,hexadecane,LDPE oligomer,-5.1,-0.319,,12,Lipid-exposed TM hairpins
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.6,-0.264,,12,Lipid-exposed TM hairpins
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,DDC_b-5,beta-5 phenylcoumaran,-7.84,-0.302,,17,Lipid-exposed TM hairpins
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,biphenyl_5-5,5-5 biphenyl dimer,-7.0,-0.269,,19,Catalytic TM helix and loop
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.17,-0.276,,18,Catalytic TM helix and loop
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.89,-0.313,,12,Lipid-exposed TM hairpins
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,diarylpropane_b-1,beta-1 diarylpropane,-7.36,-0.32,,14,Lipid-exposed TM hairpins
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-8.02,-0.321,,15,Lipid-exposed TM hairpins
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,vanillin,Monomer (vanillin),-5.28,-0.48,,10,Catalytic TM helix and loop
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,ferulic_acid,Monomer (ferulic acid),-6.44,-0.46,,12,Catalytic TM helix and loop
+Tier 1,NGMLEOHF_00458,Lignin_10,0.95,141,b-O-4_trimer,beta-O-4 trimer,-8.16,-0.221,,18,Catalytic TM helix and loop
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,cellobiose,Cellulose,-2.79,-0.121,-3.03,15,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,maltose,Starch (Biobag),-1.11,-0.048,,16,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,GGE_b-O-4,Lignin beta-O-4 dimer,-3.97,-0.173,,16,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,pinoresinol,Lignin beta-beta dimer,4.6,0.177,,15,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,PBAT_BTBA,PBAT fragment (Biobag),-4.49,-0.16,-2.0,19,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,BHBT,PBAT hydrolysis product,-5.18,-0.235,,17,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,hexadecane,LDPE oligomer,-5.63,-0.352,,15,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,SGE_b-O-4,Syringyl beta-O-4 dimer,-3.74,-0.15,,20,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,DDC_b-5,beta-5 phenylcoumaran,0.85,0.033,,18,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,biphenyl_5-5,5-5 biphenyl dimer,-2.05,-0.079,,19,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,diarylether_4-O-5,4-O-5 diaryl ether dimer,-2.44,-0.094,,19,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-3.91,-0.178,,17,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,diarylpropane_b-1,beta-1 diarylpropane,-4.72,-0.205,,15,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-4.86,-0.194,,18,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,vanillin,Monomer (vanillin),-6.03,-0.548,,14,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,ferulic_acid,Monomer (ferulic acid),-5.39,-0.385,,13,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00487,Lignin_5,0.81,87,b-O-4_trimer,beta-O-4 trimer,2.11,0.057,,22,Alpha-solenoid helix-coil junctions
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,cellobiose,Cellulose,-6.57,-0.286,-3.25,11,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,maltose,Starch (Biobag),-6.79,-0.295,,12,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,GGE_b-O-4,Lignin beta-O-4 dimer,-7.19,-0.313,,11,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,pinoresinol,Lignin beta-beta dimer,-8.22,-0.316,,12,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,PBAT_BTBA,PBAT fragment (Biobag),-6.58,-0.235,-2.36,13,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,BHBT,PBAT hydrolysis product,-5.76,-0.262,,12,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,hexadecane,LDPE oligomer,-5.06,-0.316,,10,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,SGE_b-O-4,Syringyl beta-O-4 dimer,-7.16,-0.286,,9,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,DDC_b-5,beta-5 phenylcoumaran,-7.83,-0.301,,14,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,biphenyl_5-5,5-5 biphenyl dimer,-6.87,-0.264,,12,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.35,-0.283,,15,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.91,-0.314,,11,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,diarylpropane_b-1,beta-1 diarylpropane,-7.16,-0.311,,13,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.81,-0.312,,12,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,vanillin,Monomer (vanillin),-5.07,-0.461,,7,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,ferulic_acid,Monomer (ferulic acid),-6.06,-0.433,,9,Secreted anionic-ester remodelers
+Tier 1,DDLHLLMG_00374,Lignin_5,0.79,61,b-O-4_trimer,beta-O-4 trimer,-8.56,-0.231,,16,Secreted anionic-ester remodelers
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,cellobiose,Cellulose,-4.8,-0.209,-2.78,10,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,maltose,Starch (Biobag),-4.52,-0.197,,8,Cys/Sec–Pro active-site neighborhood
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,GGE_b-O-4,Lignin beta-O-4 dimer,-4.62,-0.201,,9,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,pinoresinol,Lignin beta-beta dimer,-5.32,-0.205,,10,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,PBAT_BTBA,PBAT fragment (Biobag),-3.88,-0.139,-1.89,13,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,BHBT,PBAT hydrolysis product,-4.21,-0.191,,10,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,hexadecane,LDPE oligomer,-2.72,-0.17,,8,Cys/Sec–Pro active-site neighborhood
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,SGE_b-O-4,Syringyl beta-O-4 dimer,-4.65,-0.186,,10,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,DDC_b-5,beta-5 phenylcoumaran,-5.22,-0.201,,12,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,biphenyl_5-5,5-5 biphenyl dimer,-4.96,-0.191,,11,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,diarylether_4-O-5,4-O-5 diaryl ether dimer,-4.7,-0.181,,14,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-4.26,-0.194,,8,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,diarylpropane_b-1,beta-1 diarylpropane,-4.77,-0.207,,10,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.32,-0.213,,11,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,vanillin,Monomer (vanillin),-4.58,-0.416,,7,ER glycoprotein quality-control signature
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,ferulic_acid,Monomer (ferulic acid),-4.5,-0.321,,9,Cys/Sec–Pro active-site neighborhood
+Tier 1,GHGDCONL_00128,LDPE,0.75,12,b-O-4_trimer,beta-O-4 trimer,-5.45,-0.147,,14,ER glycoprotein quality-control signature
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,cellobiose,Cellulose,-6.91,-0.3,-4.15,11,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,maltose,Starch (Biobag),-6.87,-0.299,,12,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,GGE_b-O-4,Lignin beta-O-4 dimer,-6.47,-0.281,,11,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,pinoresinol,Lignin beta-beta dimer,-7.47,-0.287,,12,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,PBAT_BTBA,PBAT fragment (Biobag),-6.07,-0.217,-3.34,17,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,BHBT,PBAT hydrolysis product,-6.1,-0.277,,10,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,hexadecane,LDPE oligomer,-4.7,-0.294,,9,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.2,-0.248,,12,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,DDC_b-5,beta-5 phenylcoumaran,-7.0,-0.269,,12,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,biphenyl_5-5,5-5 biphenyl dimer,-6.77,-0.26,,14,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.58,-0.253,,14,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.52,-0.296,,12,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,diarylpropane_b-1,beta-1 diarylpropane,-6.5,-0.283,,11,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.24,-0.29,,12,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,vanillin,Monomer (vanillin),-5.13,-0.466,,10,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,ferulic_acid,Monomer (ferulic acid),-5.84,-0.417,,10,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00266,Lignin_10,0.61,49,b-O-4_trimer,beta-O-4 trimer,-7.2,-0.195,,12,TPR-like helical adaptor scaffolds
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,cellobiose,Cellulose,-4.74,-0.206,-4.26,8,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,maltose,Starch (Biobag),-4.79,-0.208,,7,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,GGE_b-O-4,Lignin beta-O-4 dimer,-5.48,-0.238,,7,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,pinoresinol,Lignin beta-beta dimer,-6.42,-0.247,,13,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,PBAT_BTBA,PBAT fragment (Biobag),-5.59,-0.2,-3.45,13,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,BHBT,PBAT hydrolysis product,-5.32,-0.242,,10,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,hexadecane,LDPE oligomer,-4.78,-0.299,,11,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.13,-0.205,,8,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,DDC_b-5,beta-5 phenylcoumaran,-6.2,-0.238,,8,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,biphenyl_5-5,5-5 biphenyl dimer,-5.58,-0.215,,10,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.7,-0.219,,12,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.45,-0.248,,10,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,diarylpropane_b-1,beta-1 diarylpropane,-5.83,-0.253,,12,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.83,-0.233,,11,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,vanillin,Monomer (vanillin),-4.19,-0.381,,7,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,ferulic_acid,Monomer (ferulic acid),-4.72,-0.337,,7,
+Tier 1,NGMLEOHF_00424,Lignin_10,0.46,167,b-O-4_trimer,beta-O-4 trimer,-6.14,-0.166,,12,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,cellobiose,Cellulose,-4.56,-0.198,-3.5,9,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,maltose,Starch (Biobag),-4.54,-0.197,,11,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,GGE_b-O-4,Lignin beta-O-4 dimer,-5.5,-0.239,,12,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,pinoresinol,Lignin beta-beta dimer,-6.47,-0.249,,12,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,PBAT_BTBA,PBAT fragment (Biobag),-4.9,-0.175,-3.38,12,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,BHBT,PBAT hydrolysis product,-4.61,-0.21,,11,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,hexadecane,LDPE oligomer,-4.51,-0.282,,12,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.25,-0.21,,11,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,DDC_b-5,beta-5 phenylcoumaran,-6.5,-0.25,,9,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,biphenyl_5-5,5-5 biphenyl dimer,-5.48,-0.211,,7,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.89,-0.227,,12,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.51,-0.25,,11,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,diarylpropane_b-1,beta-1 diarylpropane,-5.43,-0.236,,10,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.53,-0.221,,10,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,vanillin,Monomer (vanillin),-3.93,-0.357,,7,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,ferulic_acid,Monomer (ferulic acid),-4.64,-0.331,,10,
+Tier 1,GHGDCONL_00175,LDPE,0.37,51,b-O-4_trimer,beta-O-4 trimer,-6.09,-0.165,,13,
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,cellobiose,Cellulose,-6.34,-0.276,-3.46,12,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,maltose,Starch (Biobag),-6.53,-0.284,,14,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,GGE_b-O-4,Lignin beta-O-4 dimer,-7.48,-0.325,,15,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,pinoresinol,Lignin beta-beta dimer,-8.37,-0.322,,12,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,PBAT_BTBA,PBAT fragment (Biobag),-6.45,-0.23,-2.49,16,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,BHBT,PBAT hydrolysis product,-6.02,-0.274,,12,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,hexadecane,LDPE oligomer,-5.32,-0.333,,14,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,SGE_b-O-4,Syringyl beta-O-4 dimer,-7.12,-0.285,,12,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,DDC_b-5,beta-5 phenylcoumaran,-7.53,-0.29,,14,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,biphenyl_5-5,5-5 biphenyl dimer,-7.35,-0.283,,15,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.86,-0.302,,16,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-7.06,-0.321,,13,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,diarylpropane_b-1,beta-1 diarylpropane,-7.65,-0.333,,15,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-8.17,-0.327,,19,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,vanillin,Monomer (vanillin),-5.55,-0.505,,7,Kinase ATP-binding N-lobe
+Tier 2,AENOLBKE_00545,Cellulose,0.98,60,ferulic_acid,Monomer (ferulic acid),-6.61,-0.472,,8,Kinase ATP-binding N-lobe
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,cellobiose,Cellulose,-5.69,-0.247,-2.79,9,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,maltose,Starch (Biobag),-6.21,-0.27,,15,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,GGE_b-O-4,Lignin beta-O-4 dimer,-7.08,-0.308,,14,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,pinoresinol,Lignin beta-beta dimer,-6.84,-0.263,,14,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,PBAT_BTBA,PBAT fragment (Biobag),-5.81,-0.207,-1.89,11,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,BHBT,PBAT hydrolysis product,-6.24,-0.284,,15,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,hexadecane,LDPE oligomer,-4.69,-0.293,,15,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.27,-0.251,,9,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,DDC_b-5,beta-5 phenylcoumaran,-7.22,-0.278,,14,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,biphenyl_5-5,5-5 biphenyl dimer,-6.6,-0.254,,11,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.5,-0.25,,18,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.2,-0.282,,15,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,diarylpropane_b-1,beta-1 diarylpropane,-7.4,-0.322,,17,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.26,-0.29,,8,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,vanillin,Monomer (vanillin),-5.31,-0.483,,11,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,DDLHLLMG_00261,Lignin_5,0.97,70,ferulic_acid,Monomer (ferulic acid),-6.34,-0.453,,7,MBL/MPP metallophosphoesterase catalytic cores
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,cellobiose,Cellulose,-6.19,-0.269,-3.59,10,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,maltose,Starch (Biobag),-5.95,-0.259,,9,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,GGE_b-O-4,Lignin beta-O-4 dimer,-6.14,-0.267,,9,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,pinoresinol,Lignin beta-beta dimer,-7.23,-0.278,,13,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,PBAT_BTBA,PBAT fragment (Biobag),-5.78,-0.206,-3.06,13,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,BHBT,PBAT hydrolysis product,-5.2,-0.236,,12,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,hexadecane,LDPE oligomer,-3.95,-0.247,,9,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.2,-0.248,,12,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,DDC_b-5,beta-5 phenylcoumaran,-6.8,-0.262,,10,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,biphenyl_5-5,5-5 biphenyl dimer,-6.49,-0.25,,14,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.97,-0.23,,12,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.82,-0.265,,11,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,diarylpropane_b-1,beta-1 diarylpropane,-6.75,-0.293,,13,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.0,-0.28,,13,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,vanillin,Monomer (vanillin),-4.6,-0.418,,6,C-terminal functional extensions
+Tier 2,HGDCLHMD_00139,Biobag,0.89,50,ferulic_acid,Monomer (ferulic acid),-5.66,-0.404,,9,C-terminal functional extensions
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,cellobiose,Cellulose,-7.4,-0.322,-4.6,13,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,maltose,Starch (Biobag),-6.87,-0.299,,15,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,GGE_b-O-4,Lignin beta-O-4 dimer,-7.43,-0.323,,16,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,pinoresinol,Lignin beta-beta dimer,-7.72,-0.297,,14,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,PBAT_BTBA,PBAT fragment (Biobag),-6.71,-0.24,-3.46,19,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,BHBT,PBAT hydrolysis product,-6.09,-0.277,,18,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,hexadecane,LDPE oligomer,-5.18,-0.324,,16,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,SGE_b-O-4,Syringyl beta-O-4 dimer,-7.05,-0.282,,15,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,DDC_b-5,beta-5 phenylcoumaran,-8.01,-0.308,,17,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,biphenyl_5-5,5-5 biphenyl dimer,-7.21,-0.277,,16,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.17,-0.276,,20,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.89,-0.313,,20,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,diarylpropane_b-1,beta-1 diarylpropane,-7.24,-0.315,,16,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.8,-0.312,,15,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,vanillin,Monomer (vanillin),-5.33,-0.485,,9,Extracytosolic ligand-binding ectodomains
+Tier 2,DDLHLLMG_00537,Lignin_5,0.86,162,ferulic_acid,Monomer (ferulic acid),-6.29,-0.449,,13,Extracytosolic ligand-binding ectodomains
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,cellobiose,Cellulose,-5.92,-0.257,-2.84,12,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,maltose,Starch (Biobag),-5.5,-0.239,,11,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,GGE_b-O-4,Lignin beta-O-4 dimer,-7.21,-0.313,,11,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,pinoresinol,Lignin beta-beta dimer,-8.56,-0.329,,14,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,PBAT_BTBA,PBAT fragment (Biobag),-7.59,-0.271,-2.68,15,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,BHBT,PBAT hydrolysis product,-6.65,-0.302,,12,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,hexadecane,LDPE oligomer,-6.23,-0.389,,13,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.58,-0.263,,13,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,DDC_b-5,beta-5 phenylcoumaran,-6.33,-0.243,,11,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,biphenyl_5-5,5-5 biphenyl dimer,-7.02,-0.27,,14,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.78,-0.261,,16,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.82,-0.31,,10,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,diarylpropane_b-1,beta-1 diarylpropane,-7.16,-0.311,,10,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-8.41,-0.336,,13,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,vanillin,Monomer (vanillin),-6.39,-0.581,,10,Alpha-helical repeat scaffolds
+Tier 2,HGDCLHMD_00180,Biobag,0.86,119,ferulic_acid,Monomer (ferulic acid),-6.9,-0.493,,8,Alpha-helical repeat scaffolds
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,cellobiose,Cellulose,-6.76,-0.294,-3.51,14,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,maltose,Starch (Biobag),-7.0,-0.304,,12,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,GGE_b-O-4,Lignin beta-O-4 dimer,-7.06,-0.307,,11,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,pinoresinol,Lignin beta-beta dimer,-8.39,-0.323,,13,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,PBAT_BTBA,PBAT fragment (Biobag),-6.9,-0.246,-2.96,14,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,BHBT,PBAT hydrolysis product,-6.67,-0.303,,12,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,hexadecane,LDPE oligomer,-5.19,-0.324,,12,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,SGE_b-O-4,Syringyl beta-O-4 dimer,-7.3,-0.292,,14,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,DDC_b-5,beta-5 phenylcoumaran,-8.56,-0.329,,17,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,biphenyl_5-5,5-5 biphenyl dimer,-7.35,-0.283,,15,SAM-pocket helix-loop lid
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.78,-0.299,,15,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-7.15,-0.325,,12,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,diarylpropane_b-1,beta-1 diarylpropane,-7.67,-0.333,,15,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.99,-0.32,,13,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,vanillin,Monomer (vanillin),-5.17,-0.47,,9,SAM binding methyltransferase pocket
+Tier 2,DDLHLLMG_00368,Lignin_5,0.85,201,ferulic_acid,Monomer (ferulic acid),-6.17,-0.441,,10,SAM binding methyltransferase pocket
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,cellobiose,Cellulose,-5.38,-0.234,-3.99,7,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,maltose,Starch (Biobag),-5.21,-0.227,,8,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,GGE_b-O-4,Lignin beta-O-4 dimer,-6.09,-0.265,,9,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,pinoresinol,Lignin beta-beta dimer,-7.01,-0.27,,12,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,PBAT_BTBA,PBAT fragment (Biobag),-5.85,-0.209,-2.75,11,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,BHBT,PBAT hydrolysis product,-5.0,-0.227,,6,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,hexadecane,LDPE oligomer,-3.83,-0.239,,8,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.53,-0.221,,10,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,DDC_b-5,beta-5 phenylcoumaran,-6.74,-0.259,,11,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,biphenyl_5-5,5-5 biphenyl dimer,-6.38,-0.245,,11,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.39,-0.246,,12,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.07,-0.276,,10,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,diarylpropane_b-1,beta-1 diarylpropane,-6.54,-0.284,,12,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.53,-0.261,,12,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,vanillin,Monomer (vanillin),-4.38,-0.398,,8,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00492,Lignin_10,0.75,38,ferulic_acid,Monomer (ferulic acid),-4.91,-0.351,,7,C-terminal transporter TM bundle
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,cellobiose,Cellulose,-4.87,-0.212,-4.23,10,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,maltose,Starch (Biobag),-5.07,-0.22,,8,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,GGE_b-O-4,Lignin beta-O-4 dimer,-5.19,-0.226,,8,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,pinoresinol,Lignin beta-beta dimer,-5.88,-0.226,,10,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,PBAT_BTBA,PBAT fragment (Biobag),-4.44,-0.159,-4.07,9,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,BHBT,PBAT hydrolysis product,-4.44,-0.202,,8,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,hexadecane,LDPE oligomer,-3.21,-0.201,,8,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.07,-0.203,,8,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,DDC_b-5,beta-5 phenylcoumaran,-5.59,-0.215,,9,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,biphenyl_5-5,5-5 biphenyl dimer,-5.49,-0.211,,10,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.53,-0.213,,9,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.11,-0.232,,8,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,diarylpropane_b-1,beta-1 diarylpropane,-5.18,-0.225,,10,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.64,-0.226,,10,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,vanillin,Monomer (vanillin),-3.98,-0.362,,7,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00190,Lignin_10,0.68,81,ferulic_acid,Monomer (ferulic acid),-4.57,-0.326,,6,Metal-dependent catalytic cores
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,cellobiose,Cellulose,-6.38,-0.277,-3.46,14,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,maltose,Starch (Biobag),-6.08,-0.264,,14,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,GGE_b-O-4,Lignin beta-O-4 dimer,-6.46,-0.281,,13,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,pinoresinol,Lignin beta-beta dimer,-7.41,-0.285,,15,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,PBAT_BTBA,PBAT fragment (Biobag),-5.68,-0.203,-3.46,16,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,BHBT,PBAT hydrolysis product,-5.71,-0.26,,15,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,hexadecane,LDPE oligomer,-4.74,-0.296,,13,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.92,-0.277,,15,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,DDC_b-5,beta-5 phenylcoumaran,-7.56,-0.291,,14,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,biphenyl_5-5,5-5 biphenyl dimer,-6.91,-0.266,,15,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.44,-0.248,,14,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.7,-0.305,,13,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,diarylpropane_b-1,beta-1 diarylpropane,-6.84,-0.297,,15,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.22,-0.289,,16,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,vanillin,Monomer (vanillin),-5.23,-0.475,,8,Organelle-targeting amphipathic motifs
+Tier 2,NGMLEOHF_00083,Lignin_10,0.67,54,ferulic_acid,Monomer (ferulic acid),-5.92,-0.423,,9,Organelle-targeting amphipathic motifs
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,cellobiose,Cellulose,-4.22,-0.183,-3.8,10,SDR YXXXK catalytic loop
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,maltose,Starch (Biobag),-4.69,-0.204,,13,Ligand-access gating loops
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,GGE_b-O-4,Lignin beta-O-4 dimer,-6.32,-0.275,,14,SDR C-terminal lid helix
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,pinoresinol,Lignin beta-beta dimer,-5.66,-0.218,,9,SDR YXXXK catalytic loop
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,PBAT_BTBA,PBAT fragment (Biobag),-6.14,-0.219,-3.84,16,Ligand-access gating loops
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,BHBT,PBAT hydrolysis product,-5.78,-0.263,,15,Ligand-access gating loops
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,hexadecane,LDPE oligomer,-5.12,-0.32,,14,Ligand-access gating loops
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,SGE_b-O-4,Syringyl beta-O-4 dimer,-7.16,-0.286,,18,Ligand-access gating loops
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,DDC_b-5,beta-5 phenylcoumaran,-5.23,-0.201,,9,SDR YXXXK catalytic loop
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,biphenyl_5-5,5-5 biphenyl dimer,-4.83,-0.186,,10,SDR YXXXK catalytic loop
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.68,-0.257,,18,Ligand-access gating loops
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.55,-0.298,,12,SDR C-terminal lid helix
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,diarylpropane_b-1,beta-1 diarylpropane,-5.69,-0.247,,7,SDR YXXXK catalytic loop
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.5,-0.26,,13,SDR YXXXK catalytic loop
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,vanillin,Monomer (vanillin),-5.14,-0.467,,9,Ligand-access gating loops
+Tier 2,DDLHLLMG_00398,Lignin_5,0.63,123,ferulic_acid,Monomer (ferulic acid),-6.11,-0.436,,14,Ligand-access gating loops
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,cellobiose,Cellulose,-4.99,-0.217,-2.28,8,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,maltose,Starch (Biobag),-5.0,-0.217,,9,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,GGE_b-O-4,Lignin beta-O-4 dimer,-5.54,-0.241,,9,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,pinoresinol,Lignin beta-beta dimer,-6.85,-0.263,,11,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,PBAT_BTBA,PBAT fragment (Biobag),-5.08,-0.181,-2.49,13,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,BHBT,PBAT hydrolysis product,-4.79,-0.218,,9,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,hexadecane,LDPE oligomer,-4.16,-0.26,,12,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.58,-0.223,,11,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,DDC_b-5,beta-5 phenylcoumaran,-5.72,-0.22,,10,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,biphenyl_5-5,5-5 biphenyl dimer,-5.75,-0.221,,12,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.58,-0.215,,11,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.29,-0.24,,10,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,diarylpropane_b-1,beta-1 diarylpropane,-5.81,-0.253,,11,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.96,-0.238,,13,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,vanillin,Monomer (vanillin),-3.95,-0.359,,8,First extracellular loop after TM1
+Tier 2,DDLHLLMG_00028,Lignin_5,0.61,38,ferulic_acid,Monomer (ferulic acid),-4.77,-0.341,,9,First extracellular loop after TM1
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,cellobiose,Cellulose,-4.82,-0.21,-2.21,10,Gly/Ser-rich nucleotidyltransferase active-site loop
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,maltose,Starch (Biobag),-4.63,-0.201,,10,Gly/Ser-rich nucleotidyltransferase active-site loop
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,GGE_b-O-4,Lignin beta-O-4 dimer,-6.02,-0.262,,12,Gly/Ser-rich nucleotidyltransferase active-site loop
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,pinoresinol,Lignin beta-beta dimer,-8.14,-0.313,,10,
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,PBAT_BTBA,PBAT fragment (Biobag),-5.6,-0.2,-1.61,15,Gly/Ser-rich nucleotidyltransferase active-site loop
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,BHBT,PBAT hydrolysis product,-5.99,-0.272,,13,
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,hexadecane,LDPE oligomer,-5.22,-0.326,,13,
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.12,-0.245,,10,Gly/Ser-rich nucleotidyltransferase active-site loop
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,DDC_b-5,beta-5 phenylcoumaran,-7.01,-0.27,,13,Obg N-terminal domain
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,biphenyl_5-5,5-5 biphenyl dimer,-7.1,-0.273,,13,
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.03,-0.27,,15,Gly/Ser-rich nucleotidyltransferase active-site loop
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.76,-0.307,,11,
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,diarylpropane_b-1,beta-1 diarylpropane,-6.4,-0.278,,13,Gly/Ser-rich nucleotidyltransferase active-site loop
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.46,-0.258,,13,
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,vanillin,Monomer (vanillin),-4.52,-0.411,,8,
+Tier 2,NGMLEOHF_00131,Lignin_10,0.45,127,ferulic_acid,Monomer (ferulic acid),-5.71,-0.408,,9,
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,cellobiose,Cellulose,-4.29,-0.187,-2.45,8,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,maltose,Starch (Biobag),-4.79,-0.208,,7,
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,GGE_b-O-4,Lignin beta-O-4 dimer,-4.44,-0.193,,6,
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,pinoresinol,Lignin beta-beta dimer,-5.21,-0.2,,7,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,PBAT_BTBA,PBAT fragment (Biobag),-4.67,-0.167,-2.29,10,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,BHBT,PBAT hydrolysis product,-4.67,-0.212,,9,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,hexadecane,LDPE oligomer,-2.6,-0.163,,7,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,SGE_b-O-4,Syringyl beta-O-4 dimer,-4.87,-0.195,,7,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,DDC_b-5,beta-5 phenylcoumaran,-5.6,-0.215,,8,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,biphenyl_5-5,5-5 biphenyl dimer,-5.07,-0.195,,9,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,diarylether_4-O-5,4-O-5 diaryl ether dimer,-4.6,-0.177,,6,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-4.83,-0.22,,5,
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,diarylpropane_b-1,beta-1 diarylpropane,-5.01,-0.218,,6,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.45,-0.218,,7,Charged disordered linkers
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,vanillin,Monomer (vanillin),-4.09,-0.372,,5,
+Tier 2,DDLHLLMG_00433,Lignin_5,0.43,15,ferulic_acid,Monomer (ferulic acid),-4.74,-0.339,,8,Charged disordered linkers
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,cellobiose,Cellulose,-6.98,-0.303,-2.89,15,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,maltose,Starch (Biobag),-6.8,-0.296,,16,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,GGE_b-O-4,Lignin beta-O-4 dimer,-7.03,-0.306,,15,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,pinoresinol,Lignin beta-beta dimer,-7.24,-0.278,,13,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,PBAT_BTBA,PBAT fragment (Biobag),-6.02,-0.215,-2.11,16,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,BHBT,PBAT hydrolysis product,-5.68,-0.258,,15,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,hexadecane,LDPE oligomer,-4.34,-0.271,,11,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.58,-0.263,,16,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,DDC_b-5,beta-5 phenylcoumaran,-7.55,-0.29,,12,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,biphenyl_5-5,5-5 biphenyl dimer,-7.12,-0.274,,16,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.67,-0.257,,12,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.77,-0.308,,16,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,diarylpropane_b-1,beta-1 diarylpropane,-6.99,-0.304,,17,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.15,-0.286,,17,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,vanillin,Monomer (vanillin),-5.14,-0.467,,12,Helicase C-terminal module
+Tier 2,DDLHLLMG_00453,Lignin_5,0.43,152,ferulic_acid,Monomer (ferulic acid),-5.75,-0.411,,12,Helicase C-terminal module
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,cellobiose,Cellulose,-4.89,-0.213,-3.58,7,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,maltose,Starch (Biobag),-5.04,-0.219,,8,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,GGE_b-O-4,Lignin beta-O-4 dimer,-5.51,-0.24,,9,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,pinoresinol,Lignin beta-beta dimer,-6.35,-0.244,,10,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,PBAT_BTBA,PBAT fragment (Biobag),-5.73,-0.205,-2.94,9,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,BHBT,PBAT hydrolysis product,-4.99,-0.227,,9,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,hexadecane,LDPE oligomer,-4.38,-0.274,,7,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.17,-0.207,,9,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,DDC_b-5,beta-5 phenylcoumaran,-6.12,-0.235,,10,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,biphenyl_5-5,5-5 biphenyl dimer,-5.4,-0.208,,8,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.39,-0.207,,8,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.23,-0.238,,7,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,diarylpropane_b-1,beta-1 diarylpropane,-6.16,-0.268,,10,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.87,-0.235,,11,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,vanillin,Monomer (vanillin),-4.07,-0.37,,7,Extended coiled-coil oligomerization scaffolds
+Tier 2,GHGDCONL_00376,LDPE,0.34,31,ferulic_acid,Monomer (ferulic acid),-4.78,-0.341,,7,Extended coiled-coil oligomerization scaffolds
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,cellobiose,Cellulose,-5.36,-0.233,-3.7,9,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,maltose,Starch (Biobag),-5.58,-0.243,,11,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,GGE_b-O-4,Lignin beta-O-4 dimer,-6.43,-0.28,,11,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,pinoresinol,Lignin beta-beta dimer,-6.56,-0.252,,10,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,PBAT_BTBA,PBAT fragment (Biobag),-5.74,-0.205,-2.85,14,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,BHBT,PBAT hydrolysis product,-5.53,-0.251,,12,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,hexadecane,LDPE oligomer,-3.96,-0.247,,10,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.5,-0.26,,11,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,DDC_b-5,beta-5 phenylcoumaran,-5.91,-0.227,,11,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,biphenyl_5-5,5-5 biphenyl dimer,-6.36,-0.245,,12,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.44,-0.248,,12,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.85,-0.266,,9,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,diarylpropane_b-1,beta-1 diarylpropane,-6.1,-0.265,,10,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.01,-0.28,,13,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,vanillin,Monomer (vanillin),-4.78,-0.435,,8,Extracytoplasmic oxyanion-binding loops
+Tier 2,AENOLBKE_00022,Cellulose,0.34,21,ferulic_acid,Monomer (ferulic acid),-5.52,-0.394,,11,Extracytoplasmic oxyanion-binding loops
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,cellobiose,Cellulose,-6.02,-0.262,-3.37,9,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,maltose,Starch (Biobag),-6.04,-0.263,,10,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,GGE_b-O-4,Lignin beta-O-4 dimer,-6.58,-0.286,,11,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,pinoresinol,Lignin beta-beta dimer,-7.32,-0.282,,10,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,PBAT_BTBA,PBAT fragment (Biobag),-6.03,-0.215,-2.71,14,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,BHBT,PBAT hydrolysis product,-5.98,-0.272,,12,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,hexadecane,LDPE oligomer,-5.49,-0.343,,12,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.53,-0.261,,9,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,DDC_b-5,beta-5 phenylcoumaran,-6.81,-0.262,,11,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,biphenyl_5-5,5-5 biphenyl dimer,-7.04,-0.271,,11,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.53,-0.251,,12,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-7.03,-0.32,,11,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,diarylpropane_b-1,beta-1 diarylpropane,-6.78,-0.295,,12,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.01,-0.28,,14,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,vanillin,Monomer (vanillin),-4.93,-0.448,,8,Transporter/channel cytosolic C-terminal tails
+Tier 2,NGMLEOHF_00191,Lignin_10,0.26,54,ferulic_acid,Monomer (ferulic acid),-5.74,-0.41,,8,Transporter/channel cytosolic C-terminal tails
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,cellobiose,Cellulose,-5.89,-0.256,-3.28,11,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,maltose,Starch (Biobag),-5.93,-0.258,,13,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,GGE_b-O-4,Lignin beta-O-4 dimer,-6.7,-0.291,,15,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,pinoresinol,Lignin beta-beta dimer,-7.43,-0.286,,14,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,PBAT_BTBA,PBAT fragment (Biobag),-5.84,-0.209,-2.81,16,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,BHBT,PBAT hydrolysis product,-5.74,-0.261,,13,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,hexadecane,LDPE oligomer,-4.89,-0.306,,11,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.73,-0.269,,15,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,DDC_b-5,beta-5 phenylcoumaran,-7.12,-0.274,,13,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,biphenyl_5-5,5-5 biphenyl dimer,-7.38,-0.284,,17,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.1,-0.273,,16,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-7.14,-0.325,,14,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,diarylpropane_b-1,beta-1 diarylpropane,-6.96,-0.303,,15,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.55,-0.302,,15,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,vanillin,Monomer (vanillin),-4.85,-0.441,,9,Alpha-helical scaffold and functional residues
+Tier 2,AENOLBKE_00631,Cellulose,0.26,122,ferulic_acid,Monomer (ferulic acid),-5.91,-0.422,,11,Alpha-helical scaffold and functional residues
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,cellobiose,Cellulose,-5.72,-0.249,-3.15,8,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,maltose,Starch (Biobag),-5.89,-0.256,,9,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,GGE_b-O-4,Lignin beta-O-4 dimer,-5.94,-0.258,,10,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,pinoresinol,Lignin beta-beta dimer,-6.43,-0.247,,10,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,PBAT_BTBA,PBAT fragment (Biobag),-5.7,-0.204,-2.38,11,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,BHBT,PBAT hydrolysis product,-5.2,-0.236,,9,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,hexadecane,LDPE oligomer,-3.98,-0.249,,7,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.74,-0.23,,8,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,DDC_b-5,beta-5 phenylcoumaran,-6.01,-0.231,,8,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,biphenyl_5-5,5-5 biphenyl dimer,-5.65,-0.217,,12,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.88,-0.226,,11,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.37,-0.244,,8,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,diarylpropane_b-1,beta-1 diarylpropane,-5.71,-0.248,,9,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.36,-0.254,,10,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,vanillin,Monomer (vanillin),-4.17,-0.379,,6,UvrC central region activation
+Tier 2,ICLKJDFN_00378,LoamySoil,0.24,27,ferulic_acid,Monomer (ferulic acid),-5.03,-0.359,,8,UvrC central region activation
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,cellobiose,Cellulose,-4.77,-0.207,-2.87,9,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,maltose,Starch (Biobag),-4.34,-0.189,,7,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,GGE_b-O-4,Lignin beta-O-4 dimer,-6.22,-0.27,,9,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,pinoresinol,Lignin beta-beta dimer,-6.66,-0.256,,10,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,PBAT_BTBA,PBAT fragment (Biobag),-5.48,-0.196,-2.45,11,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,BHBT,PBAT hydrolysis product,-5.11,-0.232,,8,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,hexadecane,LDPE oligomer,-4.71,-0.294,,6,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.73,-0.229,,8,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,DDC_b-5,beta-5 phenylcoumaran,-6.5,-0.25,,11,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,biphenyl_5-5,5-5 biphenyl dimer,-5.9,-0.227,,9,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.97,-0.23,,8,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.06,-0.275,,9,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,diarylpropane_b-1,beta-1 diarylpropane,-6.52,-0.283,,9,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.11,-0.244,,9,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,vanillin,Monomer (vanillin),-4.37,-0.397,,7,
+Tier 2,NGMLEOHF_00409,Lignin_10,0.23,81,ferulic_acid,Monomer (ferulic acid),-5.6,-0.4,,8,
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,cellobiose,Cellulose,-5.69,-0.247,-4.03,9,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,maltose,Starch (Biobag),-5.22,-0.227,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,GGE_b-O-4,Lignin beta-O-4 dimer,-5.64,-0.245,,11,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,pinoresinol,Lignin beta-beta dimer,-7.25,-0.279,,10,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,PBAT_BTBA,PBAT fragment (Biobag),-5.19,-0.185,-3.46,11,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,BHBT,PBAT hydrolysis product,-5.25,-0.239,,10,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,hexadecane,LDPE oligomer,-4.28,-0.268,,11,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.32,-0.213,,9,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,DDC_b-5,beta-5 phenylcoumaran,-6.57,-0.253,,10,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,biphenyl_5-5,5-5 biphenyl dimer,-6.12,-0.235,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.7,-0.219,,11,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.65,-0.257,,10,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,diarylpropane_b-1,beta-1 diarylpropane,-5.91,-0.257,,8,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.89,-0.276,,14,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,vanillin,Monomer (vanillin),-4.6,-0.418,,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00270,Lignin_10,0.21,64,ferulic_acid,Monomer (ferulic acid),-5.09,-0.364,,8,Ser/Thr/Arg-rich targeting leaders
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,cellobiose,Cellulose,-6.32,-0.275,-2.74,11,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,maltose,Starch (Biobag),-5.83,-0.253,,9,Retroviral capsid helical assembly
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,GGE_b-O-4,Lignin beta-O-4 dimer,-6.87,-0.299,,12,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,pinoresinol,Lignin beta-beta dimer,-8.21,-0.316,,14,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,PBAT_BTBA,PBAT fragment (Biobag),-6.14,-0.219,-2.15,12,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,BHBT,PBAT hydrolysis product,-6.42,-0.292,,12,Retroviral capsid helical assembly
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,hexadecane,LDPE oligomer,-4.97,-0.311,,15,Retroviral capsid helical assembly
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,SGE_b-O-4,Syringyl beta-O-4 dimer,-7.19,-0.288,,13,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,DDC_b-5,beta-5 phenylcoumaran,-7.56,-0.291,,15,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,biphenyl_5-5,5-5 biphenyl dimer,-7.19,-0.277,,16,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.63,-0.293,,14,Retroviral capsid helical assembly
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-7.49,-0.34,,12,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,diarylpropane_b-1,beta-1 diarylpropane,-7.73,-0.336,,13,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.96,-0.318,,14,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,vanillin,Monomer (vanillin),-5.54,-0.504,,10,Small/polar beta-strand repeats
+Tier 2,ICLKJDFN_00068,LoamySoil,0.21,45,ferulic_acid,Monomer (ferulic acid),-6.44,-0.46,,11,Small/polar beta-strand repeats
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,cellobiose,Cellulose,-5.15,-0.224,-3.83,8,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,maltose,Starch (Biobag),-5.02,-0.218,,9,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,GGE_b-O-4,Lignin beta-O-4 dimer,-5.23,-0.227,,9,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,pinoresinol,Lignin beta-beta dimer,-6.23,-0.24,,12,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,PBAT_BTBA,PBAT fragment (Biobag),-4.72,-0.169,-3.22,10,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,BHBT,PBAT hydrolysis product,-4.74,-0.215,,9,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,hexadecane,LDPE oligomer,-4.21,-0.263,,8,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.25,-0.21,,10,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,DDC_b-5,beta-5 phenylcoumaran,-5.67,-0.218,,10,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,biphenyl_5-5,5-5 biphenyl dimer,-5.18,-0.199,,10,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.46,-0.21,,9,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.48,-0.249,,9,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,diarylpropane_b-1,beta-1 diarylpropane,-5.3,-0.23,,8,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.2,-0.248,,11,Ser/Thr/Gly-rich IDRs
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,vanillin,Monomer (vanillin),-4.17,-0.379,,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00323,Lignin_10,0.2,101,ferulic_acid,Monomer (ferulic acid),-4.8,-0.343,,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,cellobiose,Cellulose,-6.2,-0.27,-3.78,12,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,maltose,Starch (Biobag),-6.46,-0.281,,10,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,GGE_b-O-4,Lignin beta-O-4 dimer,-6.75,-0.293,,12,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,pinoresinol,Lignin beta-beta dimer,-8.41,-0.323,,12,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,PBAT_BTBA,PBAT fragment (Biobag),-6.1,-0.218,-3.04,13,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,BHBT,PBAT hydrolysis product,-6.45,-0.293,,11,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,hexadecane,LDPE oligomer,-4.81,-0.301,,11,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,SGE_b-O-4,Syringyl beta-O-4 dimer,-7.25,-0.29,,12,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,DDC_b-5,beta-5 phenylcoumaran,-8.11,-0.312,,17,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,biphenyl_5-5,5-5 biphenyl dimer,-7.03,-0.27,,12,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.05,-0.271,,15,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.99,-0.318,,11,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,diarylpropane_b-1,beta-1 diarylpropane,-7.3,-0.317,,11,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.67,-0.307,,12,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,vanillin,Monomer (vanillin),-4.99,-0.454,,8,Recombinase core-binding HTH hairpins
+Tier 2,ICLKJDFN_00144,LoamySoil,0.17,50,ferulic_acid,Monomer (ferulic acid),-5.95,-0.425,,6,Recombinase core-binding HTH hairpins
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,cellobiose,Cellulose,-5.42,-0.236,-2.72,9,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,maltose,Starch (Biobag),-5.83,-0.253,,14,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,GGE_b-O-4,Lignin beta-O-4 dimer,-6.31,-0.274,,15,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,pinoresinol,Lignin beta-beta dimer,-7.07,-0.272,,15,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,PBAT_BTBA,PBAT fragment (Biobag),-5.66,-0.202,-2.02,17,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,BHBT,PBAT hydrolysis product,-5.39,-0.245,,15,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,hexadecane,LDPE oligomer,-4.33,-0.271,,10,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.1,-0.244,,15,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,DDC_b-5,beta-5 phenylcoumaran,-6.44,-0.248,,12,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,biphenyl_5-5,5-5 biphenyl dimer,-6.35,-0.244,,18,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.37,-0.245,,13,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.52,-0.296,,15,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,diarylpropane_b-1,beta-1 diarylpropane,-6.14,-0.267,,14,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.06,-0.282,,12,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,vanillin,Monomer (vanillin),-4.47,-0.406,,8,Active-site rim β-loops
+Tier 2,GHGDCONL_00235,LDPE,0.16,99,ferulic_acid,Monomer (ferulic acid),-5.3,-0.379,,10,Active-site rim β-loops
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,cellobiose,Cellulose,-5.78,-0.251,-3.7,12,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,maltose,Starch (Biobag),-6.05,-0.263,,12,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,GGE_b-O-4,Lignin beta-O-4 dimer,-6.1,-0.265,,13,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,pinoresinol,Lignin beta-beta dimer,-7.01,-0.27,,13,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,PBAT_BTBA,PBAT fragment (Biobag),-4.97,-0.177,-4.05,12,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,BHBT,PBAT hydrolysis product,-5.47,-0.249,,9,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,hexadecane,LDPE oligomer,-4.01,-0.251,,12,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.11,-0.244,,12,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,DDC_b-5,beta-5 phenylcoumaran,-6.46,-0.248,,11,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,biphenyl_5-5,5-5 biphenyl dimer,-6.24,-0.24,,12,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.14,-0.236,,11,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.0,-0.273,,12,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,diarylpropane_b-1,beta-1 diarylpropane,-6.12,-0.266,,14,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.08,-0.283,,13,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,vanillin,Monomer (vanillin),-4.63,-0.421,,7,Low-complexity flexible segments
+Tier 2,DDLHLLMG_00432,Lignin_5,0.16,159,ferulic_acid,Monomer (ferulic acid),-5.43,-0.388,,7,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,cellobiose,Cellulose,-4.26,-0.185,-3.0,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,maltose,Starch (Biobag),-3.93,-0.171,,5,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,GGE_b-O-4,Lignin beta-O-4 dimer,-4.43,-0.193,,5,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,pinoresinol,Lignin beta-beta dimer,-4.88,-0.188,,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,PBAT_BTBA,PBAT fragment (Biobag),-3.31,-0.118,-2.25,5,Ser/Thr/Arg-rich targeting leaders
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,BHBT,PBAT hydrolysis product,-4.03,-0.183,,7,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,hexadecane,LDPE oligomer,-2.25,-0.141,,4,Ser/Thr/Arg-rich targeting leaders
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,SGE_b-O-4,Syringyl beta-O-4 dimer,-4.2,-0.168,,6,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,DDC_b-5,beta-5 phenylcoumaran,-4.37,-0.168,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,biphenyl_5-5,5-5 biphenyl dimer,-4.62,-0.178,,7,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,diarylether_4-O-5,4-O-5 diaryl ether dimer,-4.34,-0.167,,5,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-3.91,-0.178,,5,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,diarylpropane_b-1,beta-1 diarylpropane,-4.23,-0.184,,7,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-4.29,-0.172,,5,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,vanillin,Monomer (vanillin),-3.31,-0.301,,5,Low-complexity flexible segments
+Tier 2,AENOLBKE_00303,Cellulose,0.15,10,ferulic_acid,Monomer (ferulic acid),-3.79,-0.271,,6,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,cellobiose,Cellulose,-5.98,-0.26,-3.11,9,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,maltose,Starch (Biobag),-5.5,-0.239,,10,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,GGE_b-O-4,Lignin beta-O-4 dimer,-7.12,-0.31,,17,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,pinoresinol,Lignin beta-beta dimer,-7.89,-0.303,,16,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,PBAT_BTBA,PBAT fragment (Biobag),-6.77,-0.242,-2.47,15,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,BHBT,PBAT hydrolysis product,-6.84,-0.311,,17,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,hexadecane,LDPE oligomer,-5.73,-0.358,,17,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.16,-0.246,,11,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,DDC_b-5,beta-5 phenylcoumaran,-6.59,-0.253,,14,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,biphenyl_5-5,5-5 biphenyl dimer,-7.2,-0.277,,22,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,diarylether_4-O-5,4-O-5 diaryl ether dimer,-7.4,-0.285,,21,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.5,-0.295,,11,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,diarylpropane_b-1,beta-1 diarylpropane,-7.52,-0.327,,18,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.18,-0.287,,16,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,vanillin,Monomer (vanillin),-5.33,-0.485,,10,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00324,Lignin_10,0.14,146,ferulic_acid,Monomer (ferulic acid),-6.83,-0.488,,12,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,cellobiose,Cellulose,-4.63,-0.201,-3.28,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,maltose,Starch (Biobag),-4.51,-0.196,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,GGE_b-O-4,Lignin beta-O-4 dimer,-4.66,-0.203,,5,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,pinoresinol,Lignin beta-beta dimer,-4.42,-0.17,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,PBAT_BTBA,PBAT fragment (Biobag),-3.54,-0.126,-2.86,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,BHBT,PBAT hydrolysis product,-3.68,-0.167,,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,hexadecane,LDPE oligomer,-2.1,-0.131,,4,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,SGE_b-O-4,Syringyl beta-O-4 dimer,-4.28,-0.171,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,DDC_b-5,beta-5 phenylcoumaran,-4.11,-0.158,,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,biphenyl_5-5,5-5 biphenyl dimer,-4.28,-0.165,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,diarylether_4-O-5,4-O-5 diaryl ether dimer,-4.28,-0.165,,8,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-4.18,-0.19,,5,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,diarylpropane_b-1,beta-1 diarylpropane,-4.23,-0.184,,5,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-4.41,-0.176,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,vanillin,Monomer (vanillin),-3.37,-0.306,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00048,Lignin_10,0.14,52,ferulic_acid,Monomer (ferulic acid),-3.96,-0.283,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,cellobiose,Cellulose,-5.19,-0.226,-3.13,10,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,maltose,Starch (Biobag),-5.18,-0.225,,9,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,GGE_b-O-4,Lignin beta-O-4 dimer,-5.62,-0.244,,11,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,pinoresinol,Lignin beta-beta dimer,-6.45,-0.248,,11,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,PBAT_BTBA,PBAT fragment (Biobag),-5.63,-0.201,-2.82,15,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,BHBT,PBAT hydrolysis product,-5.18,-0.235,,12,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,hexadecane,LDPE oligomer,-4.41,-0.276,,10,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.58,-0.223,,10,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,DDC_b-5,beta-5 phenylcoumaran,-6.32,-0.243,,13,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,biphenyl_5-5,5-5 biphenyl dimer,-5.72,-0.22,,15,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.88,-0.226,,13,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.86,-0.266,,11,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,diarylpropane_b-1,beta-1 diarylpropane,-6.22,-0.27,,10,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.3,-0.252,,14,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,vanillin,Monomer (vanillin),-4.89,-0.445,,10,Glycine-rich mixed-charge IDRs
+Tier 2,NGMLEOHF_00058,Lignin_10,0.14,25,ferulic_acid,Monomer (ferulic acid),-5.65,-0.404,,11,Glycine-rich mixed-charge IDRs
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,cellobiose,Cellulose,-6.17,-0.268,-2.87,10,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,maltose,Starch (Biobag),-6.14,-0.267,,10,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,GGE_b-O-4,Lignin beta-O-4 dimer,-6.9,-0.3,,15,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,pinoresinol,Lignin beta-beta dimer,-6.67,-0.257,,13,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,PBAT_BTBA,PBAT fragment (Biobag),-6.31,-0.225,-2.33,14,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,BHBT,PBAT hydrolysis product,-6.52,-0.296,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,hexadecane,LDPE oligomer,-5.72,-0.357,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.63,-0.265,,18,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,DDC_b-5,beta-5 phenylcoumaran,-5.87,-0.226,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,biphenyl_5-5,5-5 biphenyl dimer,-6.59,-0.253,,13,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.48,-0.249,,17,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.87,-0.312,,11,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,diarylpropane_b-1,beta-1 diarylpropane,-6.51,-0.283,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.33,-0.293,,17,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,vanillin,Monomer (vanillin),-5.14,-0.467,,11,Ser/Thr/Arg-rich targeting leaders
+Tier 2,DDLHLLMG_00676,Lignin_5,0.13,159,ferulic_acid,Monomer (ferulic acid),-6.13,-0.438,,9,Alpha-helix caps and kinks
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,cellobiose,Cellulose,-4.99,-0.217,-2.58,11,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,maltose,Starch (Biobag),-3.72,-0.162,,7,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,GGE_b-O-4,Lignin beta-O-4 dimer,-5.02,-0.218,,12,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,pinoresinol,Lignin beta-beta dimer,-6.24,-0.24,,10,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,PBAT_BTBA,PBAT fragment (Biobag),-5.75,-0.205,-1.95,22,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,BHBT,PBAT hydrolysis product,-4.82,-0.219,,20,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,hexadecane,LDPE oligomer,-4.45,-0.278,,16,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,SGE_b-O-4,Syringyl beta-O-4 dimer,-4.16,-0.166,,9,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,DDC_b-5,beta-5 phenylcoumaran,-4.78,-0.184,,8,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,biphenyl_5-5,5-5 biphenyl dimer,-5.3,-0.204,,11,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,diarylether_4-O-5,4-O-5 diaryl ether dimer,-4.6,-0.177,,11,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.0,-0.227,,11,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,diarylpropane_b-1,beta-1 diarylpropane,-5.16,-0.224,,9,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.25,-0.25,,16,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,vanillin,Monomer (vanillin),-6.0,-0.545,,11,Acidic low-complexity linkers
+Tier 2,HGDCLHMD_00132,Biobag,0.13,66,ferulic_acid,Monomer (ferulic acid),-6.35,-0.454,,14,Acidic low-complexity linkers
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,cellobiose,Cellulose,-4.6,-0.2,-2.85,8,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,maltose,Starch (Biobag),-3.94,-0.171,,5,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,GGE_b-O-4,Lignin beta-O-4 dimer,-5.1,-0.222,,7,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,pinoresinol,Lignin beta-beta dimer,-5.7,-0.219,,7,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,PBAT_BTBA,PBAT fragment (Biobag),-3.92,-0.14,-2.49,9,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,BHBT,PBAT hydrolysis product,-4.15,-0.189,,7,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,hexadecane,LDPE oligomer,-3.13,-0.196,,6,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,SGE_b-O-4,Syringyl beta-O-4 dimer,-4.88,-0.195,,7,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,DDC_b-5,beta-5 phenylcoumaran,-5.7,-0.219,,7,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,biphenyl_5-5,5-5 biphenyl dimer,-5.47,-0.21,,6,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.11,-0.197,,6,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-4.73,-0.215,,7,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,diarylpropane_b-1,beta-1 diarylpropane,-5.16,-0.224,,6,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.53,-0.221,,6,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,vanillin,Monomer (vanillin),-3.76,-0.342,,4,HTH C-terminal basic tail
+Tier 2,NGMLEOHF_00047,Lignin_10,0.13,19,ferulic_acid,Monomer (ferulic acid),-4.45,-0.318,,5,HTH C-terminal basic tail
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,cellobiose,Cellulose,-6.03,-0.262,-3.72,9,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,maltose,Starch (Biobag),-5.6,-0.243,,10,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,GGE_b-O-4,Lignin beta-O-4 dimer,-5.95,-0.259,,11,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,pinoresinol,Lignin beta-beta dimer,-6.57,-0.253,,11,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,PBAT_BTBA,PBAT fragment (Biobag),-4.44,-0.159,-2.4,10,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,BHBT,PBAT hydrolysis product,-5.15,-0.234,,12,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,hexadecane,LDPE oligomer,-2.94,-0.184,,9,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.82,-0.233,,11,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,DDC_b-5,beta-5 phenylcoumaran,-6.3,-0.242,,13,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,biphenyl_5-5,5-5 biphenyl dimer,-6.0,-0.231,,12,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.56,-0.214,,11,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.37,-0.244,,9,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,diarylpropane_b-1,beta-1 diarylpropane,-6.06,-0.263,,11,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.3,-0.252,,12,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,vanillin,Monomer (vanillin),-4.8,-0.436,,10,Glycine-rich mixed-charge IDRs
+Tier 2,AENOLBKE_00069,Cellulose,0.12,67,ferulic_acid,Monomer (ferulic acid),-4.68,-0.334,,11,Glycine-rich mixed-charge IDRs
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,cellobiose,Cellulose,-4.51,-0.196,-3.02,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,maltose,Starch (Biobag),-4.21,-0.183,,6,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,GGE_b-O-4,Lignin beta-O-4 dimer,-4.87,-0.212,,8,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,pinoresinol,Lignin beta-beta dimer,-5.35,-0.206,,10,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,PBAT_BTBA,PBAT fragment (Biobag),-5.85,-0.209,-2.84,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,BHBT,PBAT hydrolysis product,-4.88,-0.222,,9,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,hexadecane,LDPE oligomer,-5.15,-0.322,,17,Alpha-helix caps and kinks
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,SGE_b-O-4,Syringyl beta-O-4 dimer,-4.3,-0.172,,5,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,DDC_b-5,beta-5 phenylcoumaran,-4.84,-0.186,,8,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,biphenyl_5-5,5-5 biphenyl dimer,-4.45,-0.171,,8,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,diarylether_4-O-5,4-O-5 diaryl ether dimer,-4.83,-0.186,,7,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-4.6,-0.209,,9,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,diarylpropane_b-1,beta-1 diarylpropane,-4.97,-0.216,,8,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-5.65,-0.226,,8,Alpha-helix caps and kinks
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,vanillin,Monomer (vanillin),-5.72,-0.52,,11,Alpha-helix caps and kinks
+Tier 2,GHGDCONL_00080,LDPE,0.12,66,ferulic_acid,Monomer (ferulic acid),-6.19,-0.442,,13,Alpha-helix caps and kinks
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,cellobiose,Cellulose,-6.83,-0.297,-3.18,13,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,maltose,Starch (Biobag),-6.23,-0.271,,13,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,GGE_b-O-4,Lignin beta-O-4 dimer,-6.65,-0.289,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,pinoresinol,Lignin beta-beta dimer,-7.17,-0.276,,13,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,PBAT_BTBA,PBAT fragment (Biobag),-5.82,-0.208,-2.97,14,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,BHBT,PBAT hydrolysis product,-6.08,-0.276,,13,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,hexadecane,LDPE oligomer,-4.41,-0.276,,10,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.97,-0.279,,14,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,DDC_b-5,beta-5 phenylcoumaran,-6.52,-0.251,,16,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,biphenyl_5-5,5-5 biphenyl dimer,-6.46,-0.248,,16,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.87,-0.264,,14,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.76,-0.307,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,diarylpropane_b-1,beta-1 diarylpropane,-7.22,-0.314,,14,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-7.05,-0.282,,11,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,vanillin,Monomer (vanillin),-5.5,-0.5,,11,Ser/Thr/Arg-rich targeting leaders
+Tier 2,NGMLEOHF_00348,Lignin_10,0.11,141,ferulic_acid,Monomer (ferulic acid),-5.77,-0.412,,12,Ser/Thr/Arg-rich targeting leaders
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,cellobiose,Cellulose,-6.39,-0.278,-3.61,11,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,maltose,Starch (Biobag),-6.26,-0.272,,10,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,GGE_b-O-4,Lignin beta-O-4 dimer,-6.33,-0.275,,10,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,pinoresinol,Lignin beta-beta dimer,-7.88,-0.303,,12,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,PBAT_BTBA,PBAT fragment (Biobag),-5.95,-0.212,-3.1,12,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,BHBT,PBAT hydrolysis product,-5.5,-0.25,,12,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,hexadecane,LDPE oligomer,-4.57,-0.286,,11,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,SGE_b-O-4,Syringyl beta-O-4 dimer,-6.34,-0.254,,11,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,DDC_b-5,beta-5 phenylcoumaran,-7.6,-0.292,,13,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,biphenyl_5-5,5-5 biphenyl dimer,-6.72,-0.258,,13,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,diarylether_4-O-5,4-O-5 diaryl ether dimer,-6.62,-0.255,,16,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-6.57,-0.299,,14,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,diarylpropane_b-1,beta-1 diarylpropane,-6.65,-0.289,,12,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.93,-0.277,,15,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,vanillin,Monomer (vanillin),-4.63,-0.421,,6,Low-complexity flexible segments
+Tier 2,GHGDCONL_00079,LDPE,0.1,280,ferulic_acid,Monomer (ferulic acid),-5.52,-0.394,,10,Low-complexity flexible segments
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,cellobiose,Cellulose,-4.79,-0.208,-3.4,9,
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,maltose,Starch (Biobag),-4.8,-0.209,,9,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,GGE_b-O-4,Lignin beta-O-4 dimer,-5.63,-0.245,,9,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,pinoresinol,Lignin beta-beta dimer,-6.53,-0.251,,8,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,PBAT_BTBA,PBAT fragment (Biobag),-4.88,-0.174,-3.22,8,Noncatalytic beta-loop surface patches
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,BHBT,PBAT hydrolysis product,-5.37,-0.244,,10,Noncatalytic beta-loop surface patches
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,hexadecane,LDPE oligomer,-4.01,-0.251,,10,Noncatalytic beta-loop surface patches
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,SGE_b-O-4,Syringyl beta-O-4 dimer,-5.55,-0.222,,9,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,DDC_b-5,beta-5 phenylcoumaran,-6.75,-0.26,,10,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,biphenyl_5-5,5-5 biphenyl dimer,-6.3,-0.242,,13,Noncatalytic beta-loop surface patches
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,diarylether_4-O-5,4-O-5 diaryl ether dimer,-5.56,-0.214,,11,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,benzylether_a-O-4,alpha-O-4 benzyl aryl ether,-5.72,-0.26,,10,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,diarylpropane_b-1,beta-1 diarylpropane,-5.95,-0.259,,10,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,LCC_feruloyl-glucose,Lignin-carbohydrate ferulate ester,-6.12,-0.245,,11,Noncatalytic beta-loop surface patches
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,vanillin,Monomer (vanillin),-4.82,-0.438,,6,C-terminal beta-sandwich edge strand
+Tier 2,NGMLEOHF_00311,Lignin_10,0.1,18,ferulic_acid,Monomer (ferulic acid),-5.2,-0.371,,10,Noncatalytic beta-loop surface patches

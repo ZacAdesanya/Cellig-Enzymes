@@ -1,0 +1,28 @@
+<div id="dr"><header><button class="x" id="dx">Close</button><b id="dt"></b><div id="ds" style="color:var(--mu);font-size:12px"></div></header><div id="dv"></div><div class="bar"><button id="b_surf">Pocket surface</button><button id="b_lab">Labels</button><button id="b_spin">Spin</button><span id="dn"></span><br>Green: substrate. Orange sticks: residues within 4 &Aring; of it. Yellow dashes: polar contacts &le;3.5 &Aring; (N/O pairs; not all are hydrogen bonds). Grey cartoon: protein. This is a docking hypothesis, not evidence of binding.</div></div>
+<script src="assets/3Dmol-min.js"></script><script src="assets/poses.js"></script>
+<script>
+(function(){{let V=null,cache={{}},cur=null,surf=null,lab=true,spin=false;
+const dark=()=>document.documentElement.getAttribute('data-theme')!=='light';
+function bg(){{return getComputedStyle(document.documentElement).getPropertyValue('--pn').trim()||'#121722';}}
+async function pdbText(id){{const d=POSES[id].dir,u=d+'/'+id+'/'+id+'.pdb';if(!cache[id]){{let r=await fetch(u).catch(()=>null);if(!r||!r.ok||/^\s*<(!doctype|html)/i.test(await r.clone().text().then(t=>t.slice(0,20)))){{r=await fetch(u+'.txt');}}if(!r.ok)throw new Error(u);cache[id]=await r.text();}}return cache[id];}}
+async function show(id,l){{const P=POSES[id],L=P.lig[l];cur=[id,l];document.getElementById('dr').classList.add('on');
+ document.getElementById('dt').innerHTML='<a href="'+P.dir+'/'+id+'/index.html">'+id+'</a> + '+l;
+ document.getElementById('ds').textContent=L.g+' | '+L.aff.toFixed(1)+' kcal/mol, LE '+L.le.toFixed(2)+(L.null!=null?', surface control '+L.null.toFixed(1):'')+' | '+P.tier+', '+P.treat+', pTM '+P.ptm.toFixed(2)+(P.relax>0?' | weakly enclosed site':'')+(P.ptm<0.5?' | low-confidence fold':'');
+ let txt;try{{txt=await pdbText(id);}}catch(e){{document.getElementById('dn').textContent='Protein structure file not available here: '+e.message;return;}}
+ if(!V)V=$3Dmol.createViewer('dv',{{backgroundColor:bg(),antialias:true}});V.setBackgroundColor(bg());
+ V.clear();surf=null;V.addModel(txt,'pdb');V.setStyle({{model:0}},{{cartoon:{{color:dark()?'#9aa6bd':'#8793ab',opacity:0.55}}}});
+ const res=Object.keys(L.names).map(Number);V.addStyle({{model:0,resi:res}},{{stick:{{radius:0.13,colorscheme:'orangeCarbon'}}}});
+ V.addModel(L.pdb,'pdb');V.setStyle({{model:1}},{{stick:{{radius:0.22,colorscheme:'greenCarbon'}}}});
+ L.hb.forEach(h=>V.addCylinder({{dashed:true,dashLength:0.25,gapLength:0.15,radius:0.05,color:'#f5c518',fromCap:1,toCap:1,start:{{x:h.a[0],y:h.a[1],z:h.a[2]}},end:{{x:h.b[0],y:h.b[1],z:h.b[2]}}}}));
+ labels();V.zoomTo({{model:1}});V.zoom(0.3);V.spin(spin?'y':false);V.render();
+ document.getElementById('dn').textContent=res.length+' contacting residues, '+L.hb.length+' polar contacts. ';}}
+function labels(){{V.removeAllLabels();if(!lab)return;const L=POSES[cur[0]].lig[cur[1]],seen={{}};
+ L.hb.forEach(h=>{{if(seen[h.r])return;seen[h.r]=1;V.addLabel(h.r,{{position:{{x:h.b[0],y:h.b[1],z:h.b[2]}},fontSize:12,fontColor:dark()?'white':'black',backgroundColor:dark()?'black':'white',backgroundOpacity:0.7,borderThickness:0}});}});}}
+document.querySelectorAll('td.c').forEach(td=>td.onclick=()=>show(td.dataset.i,td.dataset.l));
+document.getElementById('dx').onclick=()=>document.getElementById('dr').classList.remove('on');
+document.addEventListener('keydown',e=>{{if(e.key==='Escape')document.getElementById('dr').classList.remove('on');}});
+document.getElementById('b_lab').onclick=()=>{{lab=!lab;if(V){{labels();V.render();}}}};
+document.getElementById('b_spin').onclick=()=>{{spin=!spin;if(V)V.spin(spin?'y':false);}};
+document.getElementById('b_surf').onclick=()=>{{if(!V||!cur)return;if(surf!==null){{V.removeSurface(surf);surf=null;}}else{{const res=Object.keys(POSES[cur[0]].lig[cur[1]].names).map(Number);surf=V.addSurface($3Dmol.SurfaceType.VDW,{{opacity:0.55,color:'#6ea8fe'}},{{model:0,resi:res}});}}V.render();}};
+}})();
+</script>
